@@ -1,0 +1,37 @@
+{
+  "name": "fc-barcelona-theme",
+  "displayName": "FC Barcelona",
+  "description": "Barca themed color scheme",
+  "version": "0.0.1",
+  "publisher": "local85",
+  "author": "Julian Recio",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.120.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "FC Barcelona - Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/fc-barcelona-dark-color-theme.json"
+      },
+      {
+        "label": "FC Barcelona - Light",
+        "uiTheme": "vs",
+        "path": "./themes/fc-barcelona-light-color-theme.json"
+      }
+    ]
+  },
+  "type": "module",
+  "scripts": {
+    "build-theme": "node scripts/build-theme.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/local85/fc-barcelona-dark-theme"
+  }
+}
